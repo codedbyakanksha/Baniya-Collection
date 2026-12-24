@@ -1,0 +1,554 @@
+/* ==========================================================================
+   BANIYA COLLECTION — SUNSET MODERN BASE & TYPOGRAPHY
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+  overflow-x: clip;
+  max-width: 100%;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast), opacity var(--transition-fast);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-coral);
+  outline-offset: 2px;
+}
+
+/* Containers */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-left: var(--space-6);
+  padding-right: var(--space-6);
+}
+
+.container-narrow {
+  width: 100%;
+  max-width: var(--container-narrow);
+  margin: 0 auto;
+  padding-left: var(--space-6);
+  padding-right: var(--space-6);
+}
+
+/* Section Rhythm */
+.section {
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-8);
+}
+
+.section-sm {
+  padding-top: var(--space-7);
+  padding-bottom: var(--space-7);
+}
+
+.section-alt {
+  background: linear-gradient(180deg, #F6F0E8 0%, #EFE5D6 100%);
+  border-top: 1px solid rgba(200, 168, 120, 0.32);
+  border-bottom: 1px solid rgba(200, 168, 120, 0.32);
+}
+
+.section-sage {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.section-wine {
+  background-color: var(--bg-wine, #3B0D16);
+  color: #F6F0E8;
+  border-top: 1px solid rgba(200, 168, 120, 0.25);
+  border-bottom: 1px solid rgba(200, 168, 120, 0.25);
+}
+
+.section-wine .heading-lg,
+.section-wine .heading-campaign,
+.section-wine .heading-md {
+  color: #F6F0E8;
+}
+
+.section-wine .text-muted {
+  color: rgba(246, 240, 232, 0.78);
+}
+
+.section-beige {
+  background-color: var(--bg-beige, #DCC9AA);
+  color: #211A18;
+  border-top: 1px solid rgba(33, 26, 24, 0.14);
+  border-bottom: 1px solid rgba(33, 26, 24, 0.14);
+}
+
+.section-plum {
+  background-color: var(--bg-plum);
+  color: var(--text-on-dark);
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: var(--space-3);
+  max-width: 780px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: var(--space-6);
+}
+
+.section-header .text-muted {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-header-centered {
+  text-align: center;
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: var(--space-6);
+}
+
+/* Sunset Modern Typography Hierarchy */
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-promo);
+  font-size: var(--text-label);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brand-primary);
+  margin-bottom: var(--space-2);
+}
+
+.eyebrow-coral {
+  display: inline-block;
+  font-family: var(--font-promo);
+  font-size: var(--text-label);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  background-color: var(--accent-champagne);
+  color: #211A18;
+  padding: 4px 12px;
+  margin-bottom: var(--space-3);
+}
+
+.editorial-italic {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.heading-serif {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.heading-xl {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.8vw, var(--text-section));
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.heading-campaign {
+  font-family: var(--font-display);
+  font-size: clamp(2.375rem, 4.8vw, var(--text-campaign));
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+}
+
+.heading-lg {
+  font-family: var(--font-display);
+  font-size: clamp(2.05rem, 3.8vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.heading-md {
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 1.8vw, 1.4rem);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.text-link {
+  font-family: var(--font-ui);
+  font-size: var(--text-label);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border-bottom: 1.5px solid var(--text-primary);
+  padding-bottom: 3px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.text-link:hover {
+  color: var(--accent-coral);
+  border-color: var(--accent-coral);
+}
+
+/* CTA Button System (Deep Burgundy #701C2B, Champagne #C8A878, Espresso #211A18) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-promo);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 13px 26px;
+  border-radius: 3px;
+  border: 1.5px solid transparent;
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn .btn-arrow {
+  display: inline-block;
+  transition: transform 0.25s var(--ease-editorial);
+}
+
+.btn:hover .btn-arrow {
+  transform: translateX(4px);
+}
+
+.btn-primary {
+  background-color: #701C2B;
+  color: #FFFFFF;
+  border-color: #701C2B;
+}
+
+.btn-primary:hover {
+  background-color: #211A18;
+  border-color: #211A18;
+  color: #F6F0E8;
+}
+
+.btn-secondary {
+  background-color: #FFFFFF;
+  color: #211A18;
+  border-color: #211A18;
+}
+
+.btn-secondary:hover {
+  background-color: #701C2B;
+  border-color: #701C2B;
+  color: #FFFFFF;
+}
+
+.btn-sale,
+.btn-gold {
+  background-color: #C8A878;
+  color: #211A18;
+  border-color: #C8A878;
+}
+
+.btn-sale:hover,
+.btn-gold:hover {
+  background-color: #701C2B;
+  border-color: #701C2B;
+  color: #FFFFFF;
+}
+
+.btn-light {
+  background-color: #F6F0E8;
+  color: #211A18;
+  border-color: #F6F0E8;
+}
+
+.btn-light:hover {
+  background-color: #C8A878;
+  border-color: #C8A878;
+  color: #211A18;
+}
+
+.btn-sm {
+  padding: 10px 18px;
+  font-size: 0.75rem;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* 1. 3D Scroll Reveal (Meaningful Sections & Card Groups) */
+.reveal,
+.reveal-3d {
+  opacity: 0;
+  transform: perspective(1000px) translate3d(0, 32px, 0) rotateX(4deg);
+  transform-origin: center top;
+  transition: opacity 0.7s var(--ease-editorial), transform 0.75s var(--ease-editorial);
+}
+
+.reveal.is-visible,
+.reveal-3d.is-visible {
+  opacity: 1;
+  transform: perspective(1000px) translate3d(0, 0, 0) rotateX(0deg);
+}
+
+.stagger-3d {
+  opacity: 0;
+  transform: perspective(900px) translate3d(0, 26px, 0) rotateX(3.5deg);
+  transition: opacity 0.6s var(--ease-editorial), transform 0.65s var(--ease-editorial);
+}
+
+.stagger-3d.is-visible {
+  opacity: 1;
+  transform: perspective(900px) translate3d(0, 0, 0) rotateX(0deg);
+}
+
+/* Mobile & Touch Stability: replace 3D perspective/rotateX with flat vertical reveal to prevent shaking */
+@media (max-width: 1023px), (hover: none) {
+  .reveal,
+  .reveal-3d,
+  .stagger-3d {
+    transform: translate3d(0, 14px, 0);
+    transition: opacity 0.45s ease, transform 0.45s ease;
+  }
+
+  .reveal.is-visible,
+  .reveal-3d.is-visible,
+  .stagger-3d.is-visible {
+    transform: translate3d(0, 0, 0);
+  }
+
+  .btn,
+  .product-card,
+  .collage-tile {
+    will-change: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .container,
+  .container-narrow {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  h1, h2, .display-xl, .display-lg {
+    overflow-wrap: break-word;
+  }
+}
+
+/* 2. Kinetic Typography for Major Headings */
+.kinetic-heading {
+  opacity: 0;
+  transform: translateY(18px);
+  letter-spacing: 0.02em;
+  transition: opacity 0.65s var(--ease-editorial), transform 0.65s var(--ease-editorial), letter-spacing 0.75s var(--ease-editorial);
+}
+
+.kinetic-heading.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  letter-spacing: -0.02em;
+}
+
+/* 3. Mask-Based Image Reveal on Scroll */
+.img-mask-reveal {
+  clip-path: inset(12% 0 12% 0);
+  opacity: 0;
+  transition: clip-path 0.85s var(--ease-editorial), opacity 0.65s ease;
+}
+
+.img-mask-reveal.is-visible {
+  clip-path: inset(0 0 0 0);
+  opacity: 1;
+}
+
+/* 4. Page Transition Curtain (Deep Burgundy & Champagne) */
+.page-transition-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(120deg, #701C2B 0%, #211A18 65%, #C8A878 100%);
+  transform: translateY(100%);
+  transition: transform 0.28s var(--ease-editorial), opacity 0.22s ease;
+}
+
+.page-transition-curtain.is-active {
+  opacity: 0.94;
+  transform: translateY(0);
+}
+
+/* 5. 3D Fashion Editorial Image Depth & Parallax */
+.editorial-3d-frame {
+  transform-style: preserve-3d;
+  transition: transform 0.5s var(--ease-editorial), opacity 0.65s var(--ease-editorial);
+}
+
+.editorial-3d-img {
+  transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.05);
+  transition: transform 0.25s ease-out;
+  will-change: transform;
+}
+
+@keyframes pageFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+main {
+  animation: pageFadeIn 0.35s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal,
+  .reveal-3d,
+  .stagger-3d,
+  .kinetic-heading,
+  .img-mask-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+
+  .page-transition-curtain,
+  .bc-preloader {
+    display: none !important;
+  }
+
+  .editorial-3d-img {
+    transform: none !important;
+  }
+}
+
+/* Responsive Typography & Spacing */
+@media (max-width: 1024px) {
+  .container,
+  .container-narrow {
+    padding-left: var(--space-5);
+    padding-right: var(--space-5);
+  }
+
+  .section {
+    padding-top: var(--space-7);
+    padding-bottom: var(--space-7);
+  }
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 0.875rem; /* 14px mobile */
+  }
+
+  .eyebrow,
+  .eyebrow-coral,
+  .text-link {
+    font-size: 0.625rem; /* 10px mobile */
+  }
+
+  .container,
+  .container-narrow {
+    padding-left: var(--space-4);
+    padding-right: var(--space-4);
+  }
+
+  .section {
+    padding-top: var(--space-6);
+    padding-bottom: var(--space-6);
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-2);
+    margin-bottom: var(--space-5);
+  }
+}

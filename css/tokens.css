@@ -1,0 +1,106 @@
+/* ==========================================================================
+   BANIYA COLLECTION — LUXURY EDITORIAL DESIGN SYSTEM TOKENS
+   Deep Burgundy (#701C2B) · Warm Ivory (#F6F0E8) · Espresso (#211A18)
+   Champagne (#C8A878) · Pure White (#FFFFFF)
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  --bg-primary: #F6F0E8;        /* Warm Ivory */
+  --bg-surface: #FFFFFF;        /* Pure White */
+  --bg-secondary: #DCC9AA;      /* Warm Beige */
+  --bg-wine: #3B0D16;           /* Dark Wine */
+  --bg-beige: #DCC9AA;          /* Warm Beige */
+  --bg-plum: #211A18;           /* Espresso dark editorial */
+  --brand-primary: #701C2B;     /* Deep Burgundy */
+  --brand-primary-hover: #56131F;
+  --accent-champagne: #C8A878;  /* Champagne Gold */
+  --accent-coral: #C8A878;      /* Champagne alias */
+  --accent-cherry: #701C2B;     /* Burgundy accent */
+  --accent-cobalt: #211A18;     /* Espresso contrast */
+  --text-primary: #211A18;      /* Espresso */
+  --text-muted: #6B5E58;        /* Warm muted espresso */
+  --text-on-dark: #F6F0E8;
+  --white: #FFFFFF;
+  --border-stone: #DFD4C4;
+
+  --border-light: #DFD4C4;
+  --border-medium: rgba(33, 26, 24, 0.24);
+  --border-strong: rgba(33, 26, 24, 0.45);
+  --overlay-dark: rgba(33, 26, 24, 0.56);
+  --danger: #9B1C2E;
+  --success: #2C5E43;
+}
+
+[data-theme="dark"] {
+  --bg-primary: #211A18;        /* Espresso background */
+  --bg-surface: #2B2220;        /* Elevated Espresso */
+  --bg-secondary: #2B2220;
+  --bg-plum: #171210;
+  --brand-primary: #C8A878;     /* Champagne primary in dark mode */
+  --brand-primary-hover: #D6BA8E;
+  --accent-champagne: #C8A878;
+  --accent-coral: #C8A878;
+  --accent-cherry: #701C2B;
+  --accent-cobalt: #C8A878;
+  --text-primary: #F6F0E8;      /* Warm Ivory text */
+  --text-muted: #BFB2A6;
+  --text-on-dark: #F6F0E8;
+  --white: #2B2220;
+  --border-stone: #443733;
+
+  --border-light: #443733;
+  --border-medium: #5A4A45;
+  --border-strong: #7C6862;
+  --overlay-dark: rgba(15, 11, 10, 0.72);
+  --danger: #E06B79;
+  --success: #82B89A;
+}
+
+:root {
+  /* Typography: Playfair Display (headings), Inter (body), Montserrat (nav, buttons & labels) */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-editorial: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-ui: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-promo: var(--font-ui);
+
+  /* Exact Type Scale */
+  --text-label: 0.6875rem;      /* 11px */
+  --text-nav: 0.875rem;         /* 14px */
+  --text-body: 1rem;            /* 16px */
+  --text-product: 1.0625rem;    /* 17px */
+  --text-section: 3.125rem;     /* 50px */
+  --text-campaign: 4rem;        /* 64px */
+  --text-hero: 5.25rem;         /* 84px */
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6rem;
+
+  /* Layout */
+  --container-max: 1400px;
+  --container-narrow: 980px;
+  --header-height: 76px;
+  --announcement-height: 34px;
+
+  /* Transitions */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 0.22s var(--ease-editorial);
+  --transition-base: 0.35s var(--ease-editorial);
+  --transition-slow: 0.65s var(--ease-editorial);
+
+  /* Z-index layers */
+  --z-header: 100;
+  --z-backdrop: 200;
+  --z-drawer: 210;
+  --z-modal: 220;
+  --z-toast: 300;
+}

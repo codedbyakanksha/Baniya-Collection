@@ -1,0 +1,18 @@
+# BANIYA COLLECTION — Apache / XAMPP Configuration
+Options -Indexes
+DirectoryIndex index.php index.html
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+# Block direct HTTP access to sensitive config, database SQL, and include files
+<FilesMatch "\.(sql|log|ini|bak)$">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(config|database|includes)/ - [F,L]
+</IfModule>

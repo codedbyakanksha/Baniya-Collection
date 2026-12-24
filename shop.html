@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop All — BANIYA COLLECTION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css?v=20261224" />
+  <link rel="stylesheet" href="css/main.css?v=20261224" />
+  <link rel="stylesheet" href="css/components.css?v=20261224" />
+  <link rel="stylesheet" href="css/pages.css?v=20261224" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="shop-editorial-hero">
+      <div class="container">
+        <div class="shop-editorial-hero-grid">
+          <div>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="index.html">Home</a> <span>/</span> <span>Shop All</span>
+            </nav>
+            <span class="eyebrow" style="color:#C8A878;">Complete Archive</span>
+            <h1 class="heading-xl">Shop All</h1>
+            <p class="page-hero-desc">
+              Explore the complete BANIYA COLLECTION repertoire of heavyweight oversized, tailored regular fit, graphic, and essential T-shirts.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;">
+              <a href="men.html" class="btn hero-btn-ivory btn-sm">Men's Edit</a>
+              <a href="women.html" class="btn hero-btn-outline-champagne btn-sm">Women's Edit</a>
+            </div>
+          </div>
+          <div class="shop-editorial-hero-media">
+            <img src="assets/images/banners/brand-intro-campaign.jpg" alt="Baniya Collection Complete Archive" loading="eager" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="shop-toolbar">
+          <div style="display:flex;align-items:center;gap:14px;">
+            <button type="button" class="btn btn-secondary btn-sm mobile-filter-toggle" id="mobile-filter-toggle">Filters</button>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;">
+            <label for="shop-sort" class="form-label" style="margin:0;">Sort by</label>
+            <select id="shop-sort" class="sort-select">
+              <option value="featured">Featured</option>
+              <option value="newest">Newest</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="shop-layout">
+          <aside class="filter-sidebar" id="filter-sidebar">
+            <div class="filter-group">
+              <div class="filter-title">Collection</div>
+              <div class="filter-options">
+                <label class="filter-check"><input type="checkbox" name="filter-gender" value="Men" /> Men's</label>
+                <label class="filter-check"><input type="checkbox" name="filter-gender" value="Women" /> Women's</label>
+              </div>
+            </div>
+            <div class="filter-group">
+              <div class="filter-title">Category</div>
+              <div class="filter-options">
+                <label class="filter-check"><input type="checkbox" name="filter-category" value="Oversized T-shirts" /> Oversized T-shirts</label>
+                <label class="filter-check"><input type="checkbox" name="filter-category" value="Regular Fit T-shirts" /> Regular Fit T-shirts</label>
+                <label class="filter-check"><input type="checkbox" name="filter-category" value="Graphic T-shirts" /> Graphic T-shirts</label>
+                <label class="filter-check"><input type="checkbox" name="filter-category" value="Essential T-shirts" /> Essential T-shirts</label>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-title">Size</div>
+              <div class="size-pills">
+                <button type="button" class="size-pill" data-filter-size="S">S</button>
+                <button type="button" class="size-pill" data-filter-size="M">M</button>
+                <button type="button" class="size-pill" data-filter-size="L">L</button>
+                <button type="button" class="size-pill" data-filter-size="XL">XL</button>
+                <button type="button" class="size-pill" data-filter-size="XXL">XXL</button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-title">Colour</div>
+              <div class="filter-options">
+                <label class="filter-check"><input type="checkbox" name="filter-color" value="Warm Sand" /> Warm Sand</label>
+                <label class="filter-check"><input type="checkbox" name="filter-color" value="Ivory" /> Ivory</label>
+                <label class="filter-check"><input type="checkbox" name="filter-color" value="Jet Black" /> Jet Black</label>
+                <label class="filter-check"><input type="checkbox" name="filter-color" value="Charcoal" /> Charcoal</label>
+                <label class="filter-check"><input type="checkbox" name="filter-color" value="Sage Olive" /> Sage Olive</label>
+                <label class="filter-check"><input type="checkbox" name="filter-color" value="Espresso" /> Espresso</label>
+                <label class="filter-check"><input type="checkbox" name="filter-color" value="Midnight Navy" /> Midnight Navy</label>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-title">Price Range</div>
+              <div class="filter-options">
+                <label class="filter-check"><input type="radio" name="filter-price" value="all" checked /> All Prices</label>
+                <label class="filter-check"><input type="radio" name="filter-price" value="1999" /> Under &#8377;2,000</label>
+                <label class="filter-check"><input type="radio" name="filter-price" value="2499" /> Under &#8377;2,500</label>
+                <label class="filter-check"><input type="radio" name="filter-price" value="5000" /> Under &#8377;5,000</label>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-secondary btn-sm btn-full" id="clear-filters-btn">Clear Filters</button>
+          </aside>
+
+          <div class="product-grid product-grid-asymmetric" id="shop-product-grid" data-default-category="All"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Highlights Strip -->
+    <section class="section-sm section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Browse by Fit</span>
+            <h2 class="heading-lg">Explore Signature Collections</h2>
+          </div>
+        </div>
+        <div class="category-pill-strip reveal">
+          <a href="oversized.html" class="category-pill-card">
+            <span class="eyebrow" style="margin:0;">280 GSM</span>
+            <strong class="heading-serif" style="font-size:1.15rem;">Oversized Tees</strong>
+            <span class="text-muted" style="font-size:0.82rem;">Relaxed drop-shoulder drape &rarr;</span>
+          </a>
+          <a href="regular-fit.html" class="category-pill-card">
+            <span class="eyebrow" style="margin:0;">Supima Cotton</span>
+            <strong class="heading-serif" style="font-size:1.15rem;">Regular Fit</strong>
+            <span class="text-muted" style="font-size:0.82rem;">Tailored everyday polish &rarr;</span>
+          </a>
+          <a href="graphic-tees.html" class="category-pill-card">
+            <span class="eyebrow" style="margin:0;">Atelier Print</span>
+            <strong class="heading-serif" style="font-size:1.15rem;">Graphic Tees</strong>
+            <span class="text-muted" style="font-size:0.82rem;">Tonal architectural motifs &rarr;</span>
+          </a>
+          <a href="essentials.html" class="category-pill-card">
+            <span class="eyebrow" style="margin:0;">220 GSM Core</span>
+            <strong class="heading-serif" style="font-size:1.15rem;">Essentials</strong>
+            <span class="text-muted" style="font-size:0.82rem;">Unbranded daily staples &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shopping Assurance -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="benefits-grid reveal">
+          <div class="benefit-item">
+            <h3 class="benefit-title">Complimentary Shipping</h3>
+            <p class="benefit-desc">Enjoy complimentary standard delivery on all orders above ₹999.</p>
+          </div>
+          <div class="benefit-item">
+            <h3 class="benefit-title">Transparent Sizing</h3>
+            <p class="benefit-desc">Exact chest, length, and shoulder specs in our <a href="size-guide.html" style="text-decoration:underline;">Size Guide</a>.</p>
+          </div>
+          <div class="benefit-item">
+            <h3 class="benefit-title">14-Day Exchange (Demo)</h3>
+            <p class="benefit-desc">Placeholder exchange policy framework for unworn garments.</p>
+          </div>
+          <div class="benefit-item">
+            <h3 class="benefit-title">Concierge Support</h3>
+            <p class="benefit-desc">Questions about fit? Reach out via our <a href="contact.html" style="text-decoration:underline;">Contact</a> page.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js?v=20261224"></script>
+  <script src="js/store.js?v=20261224"></script>
+  <script src="js/ui.js?v=20261224"></script>
+  <script src="js/shop.js?v=20261224"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/motion.js?v=20261224"></script>
+  <script src="js/main.js?v=20261224"></script>
+</body>
+</html>

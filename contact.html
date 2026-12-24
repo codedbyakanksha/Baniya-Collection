@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — BANIYA COLLECTION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css?v=20261224" />
+  <link rel="stylesheet" href="css/main.css?v=20261224" />
+  <link rel="stylesheet" href="css/components.css?v=20261224" />
+  <link rel="stylesheet" href="css/pages.css?v=20261224" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Contact</span></nav>
+        <h1 class="heading-xl">Customer Support</h1>
+        <p class="page-hero-desc">Reach out for sizing guidance, order inquiries, or styling assistance.</p>
+      </div>
+    </section>
+    <section class="section-sm">
+      <div class="container">
+        <div class="support-cards-row">
+          <div class="support-info-card">
+            <span class="eyebrow">Concierge Hours</span>
+            <h2 class="heading-md" style="margin-bottom:6px;">Monday – Saturday</h2>
+            <p class="text-muted" style="font-size:0.875rem;">10:00 AM – 6:00 PM IST (Placeholder schedule)</p>
+          </div>
+          <div class="support-info-card">
+            <span class="eyebrow">Fit &amp; Measurements</span>
+            <h2 class="heading-md" style="margin-bottom:6px;">Sizing Guidance</h2>
+            <p class="text-muted" style="font-size:0.875rem;">Compare Oversized vs. Regular Fit in our <a href="size-guide.html" style="text-decoration:underline;color:var(--text-primary);">Size Guide</a>.</p>
+          </div>
+          <div class="support-info-card">
+            <span class="eyebrow">Policies</span>
+            <h2 class="heading-md" style="margin-bottom:6px;">Shipping &amp; Returns</h2>
+            <p class="text-muted" style="font-size:0.875rem;">Read our placeholder <a href="shipping-policy.html" style="text-decoration:underline;color:var(--text-primary);">Shipping</a> &amp; <a href="return-policy.html" style="text-decoration:underline;color:var(--text-primary);">Return</a> policies.</p>
+          </div>
+        </div>
+
+        <div class="checkout-grid">
+          <form id="contact-form" class="prose-content" novalidate>
+            <h2 style="margin-top:0;">Send a Message</h2>
+            <div class="form-group">
+              <label class="form-label" for="ct-name">Full Name</label>
+              <input class="form-input" id="ct-name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="ct-email">Email Address</label>
+              <input class="form-input" id="ct-email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="ct-msg">Message</label>
+              <textarea class="form-textarea" id="ct-msg" name="message" rows="5" placeholder="How can we assist you?" required></textarea>
+            </div>
+            <div id="contact-status" style="font-size:0.85rem;margin-bottom:12px;"></div>
+            <button type="submit" class="btn btn-primary">Send Inquiry (Demo)</button>
+          </form>
+
+          <aside class="summary-box">
+            <div style="aspect-ratio:16/10;overflow:hidden;margin-bottom:16px;border:1px solid rgba(200,168,120,0.4);">
+              <img src="assets/images/women/w-1.jpg" alt="Baniya Collection Client Concierge" style="width:100%;height:100%;object-fit:cover;object-position:center 20%;" loading="lazy" />
+            </div>
+            <span class="eyebrow">Editable Contact Placeholders</span>
+            <h2 class="heading-md" style="margin-bottom:14px;">Client Concierge</h2>
+            <p class="text-muted" style="font-size:0.9rem;margin-bottom:12px;">
+              <strong>Email (Placeholder):</strong> concierge@baniyacollection.example
+            </p>
+            <p class="text-muted" style="font-size:0.9rem;margin-bottom:12px;">
+              <strong>Phone (Placeholder):</strong> +91 00000 00000 (Mon–Sat, 10:00–18:00 IST)
+            </p>
+            <p class="text-muted" style="font-size:0.9rem;margin-bottom:20px;">
+              Looking for immediate answers on sizing or returns?
+            </p>
+            <a href="faq.html" class="btn btn-secondary btn-full">Visit FAQs</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer-mount"></div>
+  <script src="js/data.js?v=20261224"></script>
+  <script src="js/store.js?v=20261224"></script>
+  <script src="js/ui.js?v=20261224"></script>
+  <script src="js/account.js?v=20261224"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/motion.js?v=20261224"></script>
+  <script src="js/main.js?v=20261224"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Arrivals — BANIYA COLLECTION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css?v=20261224" />
+  <link rel="stylesheet" href="css/main.css?v=20261224" />
+  <link rel="stylesheet" href="css/components.css?v=20261224" />
+  <link rel="stylesheet" href="css/pages.css?v=20261224" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+  <main>
+    <!-- 1. PREMIUM HERO BANNER (Single-Photo 3D Editorial Hero) -->
+    <section class="banner-new-arrivals section-beige hero-3d-stage">
+      <div class="hero-3d-ambient hero-3d-ambient--light" aria-hidden="true"></div>
+      <div class="container">
+        <div class="banner-new-arrivals-grid">
+          <div class="banner-new-arrivals-content hero-3d-copy">
+            <nav class="breadcrumb hero-3d-anim" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>New Arrivals</span></nav>
+            <span class="seasonal-tag hero-3d-anim">Seasonal Drop · New Arrivals</span>
+            <span class="eyebrow hero-3d-anim">THE LATEST COLLECTION</span>
+            <h1 class="heading-xl hero-3d-anim" style="margin-bottom:14px;">NEW SEASON. NEW EXPRESSION.</h1>
+            <p class="text-muted hero-3d-anim" style="max-width:520px;">
+              Discover the latest arrivals from Baniya Collection. Explore contemporary T-shirt styles, refined everyday essentials and modern silhouettes designed to bring effortless style to your wardrobe.
+            </p>
+            <div class="banner-new-arrivals-actions hero-3d-anim">
+              <a href="#new-arrivals-catalog" class="btn btn-primary hero-3d-cta">SHOP NEW ARRIVALS</a>
+              <a href="shop.html" class="btn btn-secondary hero-3d-cta">EXPLORE COLLECTION</a>
+            </div>
+            <div class="hero-highlights-row hero-3d-anim">
+              <div>
+                <strong style="display:block;letter-spacing:0.08em;text-transform:uppercase;">Modern Fits</strong>
+                <span class="text-muted">Oversized &amp; Regular Cuts</span>
+              </div>
+              <div>
+                <strong style="display:block;letter-spacing:0.08em;text-transform:uppercase;">Neutral Palette</strong>
+                <span class="text-muted">Sand, Espresso &amp; Noir</span>
+              </div>
+              <div>
+                <strong style="display:block;letter-spacing:0.08em;text-transform:uppercase;">Shipping</strong>
+                <span class="text-muted">Complimentary &gt; ₹999</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-3d-frame na-hero-3d-frame">
+            <img src="assets/images/banners/campaign-new-arrivals.jpg" alt="Baniya Collection New Arrivals Men's T-Shirt Campaign" />
+            <div class="hero-3d-sheen" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. NEW SEASON INTRODUCTION & 3. FEATURED NEW COLLECTION -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Season Overview</span>
+            <h2 class="heading-lg">Designed for Effortless Rotation</h2>
+          </div>
+          <a href="oversized.html" class="text-link">View Oversized Edit</a>
+        </div>
+        <div class="editorial-pillar-grid">
+          <div class="editorial-pillar-card">
+            <h3 class="benefit-title">Contemporary Silhouettes</h3>
+            <p class="benefit-desc">Updated drop-shoulder and tailored crew cuts shaped for clean everyday proportion.</p>
+          </div>
+          <div class="editorial-pillar-card">
+            <h3 class="benefit-title">Refined Tonal Prints</h3>
+            <p class="benefit-desc">Subtle architectural and monochrome graphic editions crafted for modern street styling.</p>
+          </div>
+          <div class="editorial-pillar-card">
+            <h3 class="benefit-title">Everyday Versatility</h3>
+            <p class="benefit-desc">Easy-to-pair neutral shades built to transition seamlessly across casual and smart-casual looks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. NEW ARRIVAL PRODUCT GRID -->
+    <section class="section-sm section-alt" id="new-arrivals-catalog">
+      <div class="container">
+        <div class="section-header" style="margin-bottom:16px;">
+          <div>
+            <span class="eyebrow">Just Landed</span>
+            <h2 class="heading-lg">New Arrivals Catalog</h2>
+          </div>
+        </div>
+
+        <div class="top-filter-bar">
+          <div class="top-filter-chips">
+            <span class="form-label" style="margin:0;">Size:</span>
+            <div class="size-pills">
+              <button type="button" class="size-pill" data-filter-size="S">S</button>
+              <button type="button" class="size-pill" data-filter-size="M">M</button>
+              <button type="button" class="size-pill" data-filter-size="L">L</button>
+              <button type="button" class="size-pill" data-filter-size="XL">XL</button>
+              <button type="button" class="size-pill" data-filter-size="XXL">XXL</button>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="clear-filters-btn">Reset</button>
+          </div>
+          <div class="filter-dropdown-group">
+            <select id="shop-sort" class="sort-select" aria-label="Sort products">
+              <option value="newest">Newest First</option>
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="shop-product-grid" data-default-category="New Arrivals"></div>
+      </div>
+    </section>
+
+    <!-- 5. FASHION EDITORIAL IMAGE SECTION -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="editorial-split-feature reveal">
+          <div>
+            <span class="eyebrow">Campaign Spotlight</span>
+            <h2 class="heading-lg" style="margin-bottom:12px;">Understated Confidence in Every Silhouette</h2>
+            <p class="text-muted" style="margin-bottom:20px;">
+              Our latest release pairs clean lines with rich, versatile tones—created to stand out effortlessly whether worn solo or layered.
+            </p>
+            <a href="regular-fit.html" class="btn btn-primary">Explore Regular Fit</a>
+          </div>
+          <div class="editorial-split-feature-media">
+            <img src="assets/images/banners/regular-editorial.jpg" alt="Baniya Collection Editorial Campaign" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SHOP BY STYLE SECTION -->
+    <section class="section-sm section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Fits</span>
+            <h2 class="heading-lg">Shop by Style</h2>
+          </div>
+        </div>
+        <div class="category-pill-strip">
+          <a href="oversized.html" class="category-pill-card">
+            <span class="eyebrow" style="margin:0;">Relaxed</span>
+            <strong class="heading-serif" style="font-size:1.15rem;">Oversized Tees</strong>
+            <span class="text-muted" style="font-size:0.82rem;">Drop-shoulder silhouettes &rarr;</span>
+          </a>
+          <a href="regular-fit.html" class="category-pill-card">
+            <span class="eyebrow" style="margin:0;">Tailored</span>
+            <strong class="heading-serif" style="font-size:1.15rem;">Regular Fit</strong>
+            <span class="text-muted" style="font-size:0.82rem;">Clean everyday polish &rarr;</span>
+          </a>
+          <a href="graphic-tees.html" class="category-pill-card">
+            <span class="eyebrow" style="margin:0;">Expressive</span>
+            <strong class="heading-serif" style="font-size:1.15rem;">Graphic Tees</strong>
+            <span class="text-muted" style="font-size:0.82rem;">Minimalist print editions &rarr;</span>
+          </a>
+          <a href="essentials.html" class="category-pill-card">
+            <span class="eyebrow" style="margin:0;">Foundational</span>
+            <strong class="heading-serif" style="font-size:1.15rem;">Essentials</strong>
+            <span class="text-muted" style="font-size:0.82rem;">Timeless core crewnecks &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. MORE NEW ARRIVALS & 8. RELATED COLLECTIONS -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Explore Further</span>
+            <h2 class="heading-lg">More From the Collection</h2>
+          </div>
+          <a href="shop.html" class="text-link">Shop All</a>
+        </div>
+        <div class="product-grid" data-recommend-category="Essential T-shirts" data-recommend-limit="4"></div>
+      </div>
+    </section>
+
+    <!-- 9. NEWSLETTER SECTION -->
+    <section class="section-sm section-alt">
+      <div class="container">
+        <div class="newsletter-box">
+          <span class="eyebrow">Private Client List</span>
+          <h2 class="heading-lg">GET FIRST ACCESS.</h2>
+          <p class="text-muted" style="margin-top:8px;">
+            Be the first to hear about upcoming seasonal drops and restocks.
+          </p>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <input type="email" id="newsletter-email" placeholder="Enter your email address" aria-label="Email address" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <div class="newsletter-msg" id="newsletter-msg"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer-mount"></div>
+  <script src="js/data.js?v=20261224"></script>
+  <script src="js/store.js?v=20261224"></script>
+  <script src="js/ui.js?v=20261224"></script>
+  <script src="js/shop.js?v=20261224"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/motion.js?v=20261224"></script>
+  <script src="js/main.js?v=20261224"></script>
+</body>
+</html>

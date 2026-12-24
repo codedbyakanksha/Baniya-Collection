@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sale Collection — BANIYA COLLECTION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css?v=20261224" />
+  <link rel="stylesheet" href="css/main.css?v=20261224" />
+  <link rel="stylesheet" href="css/components.css?v=20261224" />
+  <link rel="stylesheet" href="css/pages.css?v=20261224" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+  <main>
+    <!-- Dark Wine Sale Campaign Banner (Single-Photo 3D Editorial Hero) -->
+    <section class="dark-editorial-graphic hero-3d-stage" style="background-color:#3B0D16;">
+      <div class="hero-3d-ambient" aria-hidden="true"></div>
+      <div class="container">
+        <div class="dark-editorial-graphic-grid">
+          <div class="hero-3d-copy">
+            <nav class="breadcrumb hero-3d-anim" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Sale</span></nav>
+            <span class="eyebrow-coral hero-3d-anim">Seasonal Markdowns</span>
+            <h1 class="heading-campaign hero-3d-anim" style="color:#F4EBDD;margin-bottom:14px;">
+              ARCHIVE <span class="editorial-italic" style="color:var(--accent-coral);text-transform:none;">Sale</span>
+            </h1>
+            <p class="hero-3d-anim" style="color:rgba(244,235,221,0.84);max-width:460px;margin-bottom:24px;">
+              Genuine seasonal offers across selected Men's and Women's styles. Original and discounted prices reflect our sample catalog pricing.
+            </p>
+            <div class="hero-3d-anim">
+              <a href="#sale-catalog" class="btn btn-sale hero-3d-cta">Shop Sale <span class="btn-arrow">&rarr;</span></a>
+            </div>
+          </div>
+          <div class="hero-3d-frame sale-hero-3d-frame">
+            <img src="assets/images/women/w-4.jpg" alt="Baniya Collection Sale Campaign" />
+            <div class="hero-3d-sheen" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm" id="sale-catalog">
+      <div class="container">
+        <div class="top-filter-bar">
+          <div class="top-filter-chips">
+            <span class="form-label" style="margin:0;">Collection:</span>
+            <label class="filter-check"><input type="checkbox" name="filter-gender" value="Men" /> Men's Sale</label>
+            <label class="filter-check"><input type="checkbox" name="filter-gender" value="Women" /> Women's Sale</label>
+            <div class="size-pills">
+              <button type="button" class="size-pill" data-filter-size="S">S</button>
+              <button type="button" class="size-pill" data-filter-size="M">M</button>
+              <button type="button" class="size-pill" data-filter-size="L">L</button>
+              <button type="button" class="size-pill" data-filter-size="XL">XL</button>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="clear-filters-btn">Clear</button>
+          </div>
+          <div class="filter-dropdown-group">
+            <select id="shop-sort" class="sort-select" aria-label="Sort sale products">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="newest">Newest</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="shop-product-grid" data-default-category="All" data-default-sale="true"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer-mount"></div>
+  <script src="js/data.js?v=20261224"></script>
+  <script src="js/store.js?v=20261224"></script>
+  <script src="js/ui.js?v=20261224"></script>
+  <script src="js/shop.js?v=20261224"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/motion.js?v=20261224"></script>
+  <script src="js/main.js?v=20261224"></script>
+</body>
+</html>

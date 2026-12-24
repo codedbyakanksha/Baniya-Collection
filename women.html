@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Women's Collection — BANIYA COLLECTION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css?v=20261224" />
+  <link rel="stylesheet" href="css/main.css?v=20261224" />
+  <link rel="stylesheet" href="css/components.css?v=20261224" />
+  <link rel="stylesheet" href="css/pages.css?v=20261224" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+  <main>
+    <!-- Women's Cinematic Fashion Campaign Video Hero -->
+    <section class="collection-video-hero collection-video-hero--women" aria-label="Women's Collection Campaign Video">
+      <video class="collection-hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/Black%20Hoodie%20%26%20Baggy%20Jeans%20Outfit%20_%20Women%E2%80%99s%20Streetwear%20Look.jpg">
+        <source src="assets/videos/womens-fashion-campaign.mp4" type="video/mp4" />
+      </video>
+      <div class="collection-hero-overlay collection-hero-overlay--women"></div>
+      <div class="collection-hero-grain" aria-hidden="true"></div>
+      <div class="container collection-hero-content collection-hero-content--women">
+        <div class="collection-hero-women-panel">
+          <nav class="breadcrumb collection-hero-anim" style="justify-content:center;" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Women's Collection</span></nav>
+          <span class="eyebrow collection-hero-anim" style="color:#DFC295;">Women's Edit &middot; Season 01</span>
+          <h1 class="heading-xl collection-hero-anim" style="margin-bottom:14px;color:#F6F0E8;">
+            WOMEN'S <span class="editorial-italic" style="color:#DFC295;text-transform:none;font-weight:400;">Collection</span>
+          </h1>
+          <p class="collection-hero-anim" style="color:rgba(246,240,232,0.9);max-width:48ch;margin:0 auto 24px;">
+            Effortless oversized silhouettes, crisp tailored Ivory crewnecks, and expressive graphic editions crafted for contemporary women's styling.
+          </p>
+          <div class="collection-hero-anim">
+            <a href="#women-catalog" class="btn hero-btn-women-champagne">Shop Women's Collection <span class="btn-arrow">&rarr;</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm" id="women-catalog">
+      <div class="container">
+        <div class="top-filter-bar">
+          <div class="top-filter-chips">
+            <label class="filter-check"><input type="checkbox" name="filter-category" value="Oversized T-shirts" /> Oversized</label>
+            <label class="filter-check"><input type="checkbox" name="filter-category" value="Regular Fit T-shirts" /> Regular Fit</label>
+            <label class="filter-check"><input type="checkbox" name="filter-category" value="Graphic T-shirts" /> Graphic</label>
+            <label class="filter-check"><input type="checkbox" name="filter-category" value="Essential T-shirts" /> Essentials</label>
+            <div class="size-pills">
+              <button type="button" class="size-pill" data-filter-size="XS">XS</button>
+              <button type="button" class="size-pill" data-filter-size="S">S</button>
+              <button type="button" class="size-pill" data-filter-size="M">M</button>
+              <button type="button" class="size-pill" data-filter-size="L">L</button>
+              <button type="button" class="size-pill" data-filter-size="XL">XL</button>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="clear-filters-btn">Reset</button>
+          </div>
+          <div class="filter-dropdown-group">
+            <select id="shop-sort" class="sort-select" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="newest">Newest</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="shop-product-grid" data-default-category="All" data-default-gender="Women"></div>
+      </div>
+    </section>
+
+    <!-- Women's Editorial Feature -->
+    <section class="section-sm section-wine">
+      <div class="container">
+        <div class="editorial-split-feature reveal">
+          <div class="editorial-split-feature-media">
+            <img src="assets/download%20(1).jpg" alt="Women's Everyday Streetwear Styling" loading="lazy" />
+          </div>
+          <div>
+            <span class="eyebrow" style="color:#FFFFFF;font-weight:700;">Women's Styling</span>
+            <h2 class="heading-lg" style="margin-bottom:12px;">Effortless From Studio to Street</h2>
+            <p class="text-muted" style="margin-bottom:20px;">
+              Pair crisp Ivory crewnecks with high-waisted denim or drape our Dusty Coral oversized silhouette over relaxed tailoring.
+            </p>
+            <a href="sale.html" class="btn btn-secondary">Explore Women's Sale</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer-mount"></div>
+  <script src="js/data.js?v=20261224"></script>
+  <script src="js/store.js?v=20261224"></script>
+  <script src="js/ui.js?v=20261224"></script>
+  <script src="js/shop.js?v=20261224"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/motion.js?v=20261224"></script>
+  <script src="js/main.js?v=20261224"></script>
+</body>
+</html>

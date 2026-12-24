@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oversized Tees — BANIYA COLLECTION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css?v=20261224" />
+  <link rel="stylesheet" href="css/main.css?v=20261224" />
+  <link rel="stylesheet" href="css/components.css?v=20261224" />
+  <link rel="stylesheet" href="css/pages.css?v=20261224" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+  <main>
+    <!-- Distinct Architectural 60/40 Split Banner -->
+    <section class="split-banner-oversized" style="background-color:#3B0D16;color:#F6F0E8;">
+      <div class="split-banner-oversized-media">
+        <img src="assets/Your%20Brand%20Deserves%20More%20Than%20a%20Basic%20T-Shirt!%20__%20Aiimstorms.jpg" alt="Oversized Fit Streetwear Collection" />
+      </div>
+      <div class="split-banner-oversized-copy" style="background-color:#3B0D16;color:#F6F0E8;">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Oversized Tees</span></nav>
+        <span class="eyebrow" style="color:#C8A878;">Relaxed Architecture</span>
+        <h1 class="heading-xl" style="margin-bottom:12px;color:#F6F0E8;">Oversized Fit</h1>
+        <p style="color:rgba(246,240,232,0.82);">
+          Engineered with dropped shoulders, boxy chest proportions, and dense 260–280 GSM combed cotton that holds its sculptural form.
+        </p>
+        <div class="spec-pills">
+          <span class="spec-pill">280 GSM Jersey</span>
+          <span class="spec-pill">Drop Shoulder</span>
+          <span class="spec-pill">Thick Ribbed Collar</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="top-filter-bar">
+          <div class="top-filter-chips">
+            <span class="form-label" style="margin:0;">Filter Size:</span>
+            <div class="size-pills">
+              <button type="button" class="size-pill" data-filter-size="S">S</button>
+              <button type="button" class="size-pill" data-filter-size="M">M</button>
+              <button type="button" class="size-pill" data-filter-size="L">L</button>
+              <button type="button" class="size-pill" data-filter-size="XL">XL</button>
+              <button type="button" class="size-pill" data-filter-size="XXL">XXL</button>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="clear-filters-btn">Clear</button>
+          </div>
+          <div class="filter-dropdown-group">
+            <select id="shop-sort" class="sort-select" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="newest">Newest</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="shop-product-grid" data-default-category="Oversized T-shirts"></div>
+      </div>
+    </section>
+
+    <!-- Streetwear Styling & Proportion Guide -->
+    <section class="section-sm section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Proportion &amp; Styling</span>
+            <h2 class="heading-lg">How to Wear the Oversized Fit</h2>
+          </div>
+          <a href="size-guide.html" class="text-link">Size Measurements</a>
+        </div>
+        <div class="editorial-pillar-grid reveal">
+          <div class="editorial-pillar-card">
+            <h3 class="benefit-title">Relaxed Streetwear</h3>
+            <p class="benefit-desc">Take your true size for a dropped shoulder and boxy drape over wide-leg denim or cargo trousers.</p>
+          </div>
+          <div class="editorial-pillar-card">
+            <h3 class="benefit-title">Smart Layering</h3>
+            <p class="benefit-desc">Pair Warm Sand or Ecru under an unstructured linen overshirt for effortless weekend tailoring.</p>
+          </div>
+          <div class="editorial-pillar-card">
+            <h3 class="benefit-title">280 GSM Structure</h3>
+            <p class="benefit-desc">Heavyweight jersey resists creasing and maintains a clean architectural silhouette all day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cross-Sell Recommendations -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">You May Also Like</span>
+            <h2 class="heading-lg">Pair With Graphic &amp; Essential Tees</h2>
+          </div>
+          <a href="shop.html" class="text-link">View All</a>
+        </div>
+        <div class="product-grid" data-recommend-category="ExcludeOversized" data-recommend-limit="4"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer-mount"></div>
+  <script src="js/data.js?v=20261224"></script>
+  <script src="js/store.js?v=20261224"></script>
+  <script src="js/ui.js?v=20261224"></script>
+  <script src="js/shop.js?v=20261224"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/motion.js?v=20261224"></script>
+  <script src="js/main.js?v=20261224"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Men's Collection — BANIYA COLLECTION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css?v=20261224" />
+  <link rel="stylesheet" href="css/main.css?v=20261224" />
+  <link rel="stylesheet" href="css/components.css?v=20261224" />
+  <link rel="stylesheet" href="css/pages.css?v=20261224" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+  <main>
+    <!-- Men's Cinematic Fashion Campaign Video Hero -->
+    <section class="collection-video-hero collection-video-hero--men" aria-label="Men's Collection Campaign Video">
+      <video class="collection-hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/Social%20media%20ads_%20Poster%20design%20_Tshirt%20ads.jpg">
+        <source src="assets/videos/mens-fashion-campaign.mp4" type="video/mp4" />
+      </video>
+      <div class="collection-hero-overlay collection-hero-overlay--men"></div>
+      <div class="collection-hero-grain" aria-hidden="true"></div>
+      <div class="container collection-hero-content collection-hero-content--men">
+        <div class="collection-hero-men-box">
+          <nav class="breadcrumb collection-hero-anim" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Men's Collection</span></nav>
+          <span class="eyebrow collection-hero-anim" style="color:#C8A878;">Men's Edit &middot; Season 01</span>
+          <h1 class="heading-xl collection-hero-anim" style="margin-bottom:14px;color:#F6F0E8;">MEN'S COLLECTION</h1>
+          <p class="collection-hero-anim" style="color:rgba(246,240,232,0.88);max-width:500px;">
+            Architectural oversized silhouettes, tailored regular-fit crewnecks, expressive graphic tees, and everyday menswear essentials.
+          </p>
+          <div class="collection-hero-anim" style="margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;">
+            <a href="#mens-catalog" class="btn hero-btn-ivory">Shop Men's Collection <span class="btn-arrow">&rarr;</span></a>
+          </div>
+          <div class="spec-pills collection-hero-anim" style="margin-top:20px;">
+            <a href="oversized.html" class="spec-pill">Oversized Tees</a>
+            <a href="regular-fit.html" class="spec-pill">Regular Fit</a>
+            <a href="graphic-tees.html" class="spec-pill">Graphic Tees</a>
+            <a href="essentials.html" class="spec-pill">Casual Essentials</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm" id="mens-catalog">
+      <div class="container">
+        <div class="shop-toolbar">
+          <div style="display:flex;align-items:center;gap:14px;">
+            <button type="button" class="btn btn-secondary btn-sm mobile-filter-toggle" id="mobile-filter-toggle">Filters</button>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;">
+            <label for="shop-sort" class="form-label" style="margin:0;">Sort by</label>
+            <select id="shop-sort" class="sort-select">
+              <option value="featured">Featured</option>
+              <option value="newest">Newest</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="shop-layout">
+          <aside class="filter-sidebar" id="filter-sidebar">
+            <div class="filter-group">
+              <div class="filter-title">Category</div>
+              <div class="filter-options">
+                <label class="filter-check"><input type="checkbox" name="filter-category" value="Oversized T-shirts" /> Oversized T-shirts</label>
+                <label class="filter-check"><input type="checkbox" name="filter-category" value="Regular Fit T-shirts" /> Regular Fit T-shirts</label>
+                <label class="filter-check"><input type="checkbox" name="filter-category" value="Graphic T-shirts" /> Graphic T-shirts</label>
+                <label class="filter-check"><input type="checkbox" name="filter-category" value="Essential T-shirts" /> Essential T-shirts</label>
+              </div>
+            </div>
+            <div class="filter-group">
+              <div class="filter-title">Size</div>
+              <div class="size-pills">
+                <button type="button" class="size-pill" data-filter-size="S">S</button>
+                <button type="button" class="size-pill" data-filter-size="M">M</button>
+                <button type="button" class="size-pill" data-filter-size="L">L</button>
+                <button type="button" class="size-pill" data-filter-size="XL">XL</button>
+                <button type="button" class="size-pill" data-filter-size="XXL">XXL</button>
+              </div>
+            </div>
+            <div class="filter-group">
+              <div class="filter-title">Price Range</div>
+              <div class="filter-options">
+                <label class="filter-check"><input type="radio" name="filter-price" value="all" checked /> All Prices</label>
+                <label class="filter-check"><input type="radio" name="filter-price" value="1999" /> Under &#8377;2,000</label>
+                <label class="filter-check"><input type="radio" name="filter-price" value="2499" /> Under &#8377;2,500</label>
+              </div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm btn-full" id="clear-filters-btn">Clear Filters</button>
+          </aside>
+
+          <div class="product-grid mens-aligned-grid" id="shop-product-grid" data-default-category="All" data-default-gender="Men"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer-mount"></div>
+  <script src="js/data.js?v=20261224"></script>
+  <script>
+    /* Men's Collection page ONLY: replace dark/hanger shots with distinct male model & uploaded editorial photos */
+    (function () {
+      if (!window.BCData || !Array.isArray(window.BCData.PRODUCTS)) return;
+      var menOverrides = {
+        'bc-os-02': ['assets/images/banners/campaign-new-arrivals.jpg'],
+        'bc-gr-03': ['assets/images/download%20(3).jpg'],
+        'bc-gr-04': ['assets/images/banners/brand-intro-campaign.jpg'],
+        'bc-es-04': ['assets/images/download%20(2).jpg']
+      };
+      window.BCData.PRODUCTS.forEach(function (p) {
+        if (p.gender === 'Men' && menOverrides[p.id]) {
+          p.images = menOverrides[p.id];
+        }
+      });
+    })();
+  </script>
+  <script src="js/store.js?v=20261224"></script>
+  <script src="js/ui.js?v=20261224"></script>
+  <script src="js/shop.js?v=20261224"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/motion.js?v=20261224"></script>
+  <script src="js/main.js?v=20261224"></script>
+</body>
+</html>
